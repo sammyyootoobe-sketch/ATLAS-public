@@ -1,0 +1,10 @@
+[package]
+name = "atlas-voice"
+version = "0.1.0"
+edition = "2021"
+description = "ATLAS voice: Parakeet speech-to-text and Kokoro speech, on the CPU via sherpa-onnx."
+
+[dependencies]
+# Shared libraries from C:\ATLAS-Fast\runtimes (see .cargo/config.toml); the build copies the DLLs next to atlas.exe.
+sherpa-onnx = { version = "=2.0.3", default-features = false, features = ["shared"] }
+cpal = "0.17"

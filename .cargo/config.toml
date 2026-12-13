@@ -1,0 +1,3 @@
+# sherpa-onnx (ATLAS voice) links to the runtime already on this PC instead of downloading one at build time.
+[env]
+SHERPA_ONNX_LIB_DIR = "C:\\ATLAS-Fast\\runtimes\\sherpa-onnx-v2.0.3-win-x64-shared-MD-Release\\lib"

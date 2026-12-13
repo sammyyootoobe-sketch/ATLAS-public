@@ -1,0 +1,19 @@
+[package]
+name = "atlas-core"
+version = "0.1.0"
+edition = "2021"
+description = "ATLAS core: organisation, Safety Core, audit trail, store and workflows. No UI, no Tauri."
+
+[dependencies]
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+thiserror = "2"
+ureq = { version = "3", default-features = false, features = ["json", "rustls", "gzip"] }
+sysinfo = { version = "0.40", default-features = false, features = ["system", "disk"] }
+
+[dev-dependencies]
+tempfile = "3"
